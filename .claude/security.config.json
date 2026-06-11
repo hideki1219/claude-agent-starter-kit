@@ -1,0 +1,19 @@
+{
+  "_comment": "セキュリティフックの設定。導入時に registry を自社環境に合わせて書き換えること",
+  "registry": {
+    "_comment": "JFrog Artifactory等の社内レジストリ。enforce=true かつ設定ファイル未検出/外部レジストリ向きの場合、パッケージ追加コマンドをブロックする",
+    "enforce": true,
+    "nuget": {
+      "configFiles": ["NuGet.config", "nuget.config"],
+      "requiredUrlPattern": "REPLACE-ME\\.jfrog\\.io"
+    },
+    "npm": {
+      "configFiles": [".npmrc"],
+      "requiredUrlPattern": "REPLACE-ME\\.jfrog\\.io"
+    }
+  },
+  "backups": {
+    "_comment": "PreCompactで退避するトランスクリプトの保持世代数",
+    "keepLast": 5
+  }
+}

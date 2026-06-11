@@ -1,0 +1,12 @@
+# トランスクリプト退避先(平文・シークレット混入の可能性あり)— 絶対にコミットしない
+.claude/backups/
+
+# ローカル個人設定
+.claude/settings.local.json
+
+# シークレット類
+.env
+.env.*
+*.pfx
+*.snk
+*.p12
